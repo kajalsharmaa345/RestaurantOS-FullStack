@@ -1,0 +1,16 @@
+{
+  "name": "restaurantos-fullstack",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Complete Full-Stack Restaurant Management System (Node.js + SQLite REST API + Responsive Web App)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "reset-db": "node server/db.js --reset"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
